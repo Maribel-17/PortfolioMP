@@ -1,64 +1,84 @@
+/* =========================
+   SOBRE MÍ - MOBILE FIRST
+========================= */
+
 .section-sobre-mi {
   background-color: var(--color11);
   text-align: center;
-  padding: 4.5rem 2rem 4rem;
+  padding: 5.5rem 2rem;
   color: var(--color4);
-  gap: 48px;
-  background-size: cover;
   scroll-margin-top: 100px;
 }
 
-.info {
-  margin-bottom: 60px;
+.section-sobre-mi .info {
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
-.section-sobre-mi h1,
 .section-sobre-mi h2 {
   font-size: var(--font-lg);
-  margin: 2rem 0px 4rem;
+  margin: 0 0 2.5rem;
   color: var(--color3);
   font-weight: 700;
 }
 
-.section-sobre-mi p {
-  font-size: var(--font-sm);
-  text-align: justify;
-  line-height: 1.5rem;
+.sobre-mi-texto {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 660px;
+  margin: 0 auto;
 }
 
-@media screen and (min-width: 768px) {
+.section-sobre-mi p {
+  font-size: var(--font-sm);
+  text-align: left;
+  line-height: 1.75;
+}
 
-  .section-sobre-mi .info h1,
-  .section-sobre-mi .info h2 {
+/* TABLET */
+@media screen and (min-width: 768px) {
+  .section-sobre-mi {
+    padding: 6rem 2rem;
+  }
+
+  .section-sobre-mi h2 {
     font-size: var(--font-xl);
   }
 
-  .section-sobre-mi .info p {
+  .section-sobre-mi p {
     font-size: var(--font-md);
-    line-height: 1.8rem;
+    line-height: 1.7;
   }
-
 }
 
+/* DESKTOP */
 @media screen and (min-width: 1024px) {
-  .info,
-  .container-formacion {
+  .section-sobre-mi {
+    padding: 6.5rem 2rem;
+  }
+
+  .section-sobre-mi .info {
     display: flex;
     flex-direction: row;
     justify-content: space-around;
     align-items: center;
-    height: 350px;
-    max-width: 1200px;
+    gap: 4rem;
+    height: auto;
+    min-height: 380px;
     margin: auto;
   }
 
-  .section-sobre-mi .info h1,
-  .section-sobre-mi .info h2 {
+  .section-sobre-mi h2 {
     font-size: var(--font-xxl);
+    margin: 0;
+    flex-shrink: 0;
   }
 
-  .section-sobre-mi .info p {
-    line-height: 1.8rem;
+  .sobre-mi-texto {
+    flex: 0 1 600px;
     max-width: 600px;
+    margin: 0;
+    gap: 1.75rem;
   }
 }
